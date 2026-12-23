@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Kawah" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF5A1F</item>
+        <item name="colorPrimaryVariant">#CC3D10</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#121117</item>
+        <item name="android:navigationBarColor">#121117</item>
+        <item name="android:windowBackground">#121117</item>
+    </style>
+</resources>

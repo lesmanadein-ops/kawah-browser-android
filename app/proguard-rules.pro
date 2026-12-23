@@ -1,0 +1,1 @@
+-keep class com.kawah.browser.RustCore { native <methods>; }

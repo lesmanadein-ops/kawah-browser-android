@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121117">
+
+    <!-- Top Address Bar + Meter Api -->
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:background="#1B1924">
+
+        <ImageButton
+            android:id="@+id/btnHome"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Beranda"
+            android:src="@android:drawable/ic_menu_compass"
+            android:tint="#FFA63A" />
+
+        <EditText
+            android:id="@+id/urlInput"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="6dp"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:background="#282536"
+            android:hint="Cari atau ketik alamat…"
+            android:textColor="#F4F2F8"
+            android:textColorHint="#8E89A3"
+            android:textSize="14sp"
+            android:singleLine="true"
+            android:imeOptions="actionGo"
+            android:inputType="textUri" />
+
+        <TextView
+            android:id="@+id/meterApiBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:paddingStart="9dp"
+            android:paddingEnd="9dp"
+            android:gravity="center"
+            android:background="#2E1A14"
+            android:text="🔥 --MB"
+            android:textColor="#FF944D"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:progressTint="#FF5A1F"
+        android:visibility="gone" />
+
+    <!-- WebView Container -->
+    <FrameLayout
+        android:id="@+id/webContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Bottom Action Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#1B1924"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            style="?attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="◀"
+            android:textColor="#D9D5E8"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnNewTab"
+            style="?attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="+ Tab"
+            android:textAllCaps="false"
+            android:textColor="#D9D5E8"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnEmberTab"
+            style="?attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="🔥 Bara"
+            android:textAllCaps="false"
+            android:textColor="#FF7A2F"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnTabs"
+            style="?attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Tab (1)"
+            android:textAllCaps="false"
+            android:textColor="#D9D5E8"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnAdblock"
+            style="?attr/borderlessButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="🛡 ON"
+            android:textAllCaps="false"
+            android:textColor="#74E39A"
+            android:textSize="11sp" />
+    </LinearLayout>
+</LinearLayout>
